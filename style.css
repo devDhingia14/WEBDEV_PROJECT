@@ -1,0 +1,43 @@
+/* ===== style.css: very simple styling (black text on white) ===== */
+
+/* 1. Whole page: font, readable text and space around the content */
+body {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;       /* space between lines */
+  max-width: 800px;       /* content does not become too wide on big screens */
+  margin: 0 auto;         /* keeps the content in the middle */
+  padding: 15px;
+}
+
+/* 2. Menu at the top */
+header {
+  border-bottom: 1px solid black;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+.logo { margin: 0 0 8px 0; font-size: 24px; }
+nav ul { list-style: none; margin: 0; padding: 0; }
+nav li { display: inline-block; margin-right: 15px; }
+nav a.active { font-weight: bold; }   /* the page you are on is bold */
+
+/* 3. Headings and boxes of text */
+h2 { margin-top: 30px; }
+.card { margin: 10px 0; }
+
+/* 4. Photos and captions (images never go outside the screen) */
+img { max-width: 100%; height: auto; }
+figure { margin: 15px 0; }
+figure img { max-width: 300px; }
+
+/* 5. Contact form */
+label { display: block; margin-top: 10px; }
+input, textarea { width: 100%; max-width: 400px; font-size: 16px; }
+
+/* 6. Footer at the bottom */
+footer { border-top: 1px solid black; margin-top: 30px; padding-top: 10px; text-align: center; }
+
+/* 7. Small screens (mobile): slightly smaller text */
+@media (max-width: 600px) {
+  body { font-size: 15px; }
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Dev Kumar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Menu: the same on every page -->
+  <header>
+    <h1 class="logo">Dev Kumar</h1>
+    <nav>
+      <ul><li><a href="index.html">Home</a></li><li><a href="profile.html">Profile</a></li><li><a href="interests.html">Interests</a></li><li><a href="goals.html">Goals</a></li><li><a href="skills.html">Skills &amp; Awards</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html" class="active">Contact</a></li></ul>
+    </nav>
+  </header>
+
+  <main>
+    <a class="back" href="index.html">&larr; Back to Home</a>
+    <h2>Contact me</h2>
+    <section class="hero">
+      <div>
+        <!-- "required" makes the browser check that the field is filled -->
+        <form class="card" action="mailto:sahilkumar7060281511@gmail.com" method="post" enctype="text/plain">
+          <label for="name">Name *</label>
+          <input type="text" id="name" name="Name" required>
+
+          <label for="email">Email address *</label>
+          <input type="email" id="email" name="Email" required>
+
+          <label for="date">Preferred date to connect</label>
+          <input type="date" id="date" name="Date">
+
+          <label for="message">Message *</label>
+          <textarea id="message" name="Message" rows="5" required></textarea>
+
+          <button class="btn" type="submit">Send message</button>
+        </form>
+        <div class="card">
+          <h3>Find me online</h3>
+          <p>Email: <a href="mailto:sahilkumar7060281511@gmail.com">sahilkumar7060281511@gmail.com</a></p>
+          <p><a href="https://www.linkedin.com/in/dev-kumar-33702b423" target="_blank">LinkedIn</a> &middot; <a href="https://www.instagram.com/devexe.__" target="_blank">Instagram</a></p>
+          <p>YouTube: 12K subscribers</p>
+        </div>
+      </div>
+      <figure>
+        <img src="images/dev-suit.jpg" alt="Dev Kumar in a suit">
+        <figcaption>Let&rsquo;s build something together</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <!-- Footer: the same on every page -->
+  <footer>
+    <p>&copy; 2026 Dev Kumar. Thanks for visiting!</p>
+  </footer>
+
+</body>
+</html>
